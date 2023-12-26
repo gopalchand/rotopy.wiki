@@ -3,7 +3,7 @@
 ## Step by step guide using Stable Diffusion
 
 ### Starting point
-Let's start with the following image: ![ This 1980s photograph, taken within a Centers for Disease Control influenza testing laboratory, showed a laboratorian entering data into an influenza-specific database while seated at a computer workstation.](https://upload.wikimedia.org/wikipedia/commons/1/14/1980s_computer_worker%2C_Centers_for_Disease_Control.jpg)
+Let's start with the following image: ![ This 1980s photograph, taken within a Centers for Disease Control influenza testing laboratory, showed a laboratorian entering data into an influenza-specific database while seated at a computer workstation.](https://drstemrepair.com/stable-diffusion/rotofy/1980s_computer_worker%2C_Centers_for_Disease_Control.jpg)
 
 ### Upload into Stable Diffusion
 version: ``[v1.7.0](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commit/cf2772fab0af5573da775e7437e6acdca424f26e)  •  python: 3.10.6  •  torch: 2.0.1+cu118  •  xformers: 0.0.20  •  gradio: 3.41.2``
@@ -39,12 +39,12 @@ Main parameters:
 * Denoising strength curve = ``Aggressive``
 * Append interrogated prompt at each iteration = ``CLIP``
 
-![Paramter settings for loopback script](http://www.drstemprepair.com/stable-diffusion/rotofy/interface2.jpg)
+![Paramter settings for loopback script](https://drstemrepair.com/stable-diffusion/rotofy/interface2.jpg)
 
 Hit generate and find the results folder for Stable Diffusion for today's day:
 ``stable-diffusion-webui\outputs\img2img-images\YYYY-MM-DD``
 
-![List of PNG images from the Stable Diffusion output folder](http://www.drstemprepair.com/stable-diffusion/rotofy/image_list.jpg)
+![List of PNG images from the Stable Diffusion output folder](https://drstemrepair.com/stable-diffusion/rotofy/image_list.jpg)
 
 ### Process the resulting files
 
@@ -58,4 +58,4 @@ Copy the relevant files to another folder and then enter the following in a comm
 
 The resulting movie file can now be viewed.
 
-![Example frame showing annotation](http://www.drstemprepair.com/stable-diffusion/example_frame.jpg)
+![Example frame showing annotation](https://drstemrepair.com/stable-diffusion/rotofy/example_frame.jpg)
