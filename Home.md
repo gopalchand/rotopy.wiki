@@ -14,20 +14,20 @@ Model is [https://civitai.com/models/133005/juggernaut-xl]( juggernautXL_v7Rundi
 Save the file and upload it into Stable Diffusion in the img2img tab
 
 Main parameters:
-Sampling steps = ``20`` (default)
-Width = ``640``
-Height = ``512``
-Batch count = ``1`` (default)
-Batch size = ``1`` (default)
-CFG Scale = ``7`` (default)
-Denoising strength = ``0.5``
-Seed = ``217832897234`` (you can use your own or use -1 to generate a new one)
+* Sampling steps = ``20`` (default)
+* Width = ``640``
+* Height = ``512``
+* Batch count = ``1`` (default)
+* Batch size = ``1`` (default)
+* CFG Scale = ``7`` (default)
+* Denoising strength = ``0.5``
+* Seed = ``217832897234`` (you can use your own or use -1 to generate a new one)
 
-Script = ``Loopback``
-Loops = ``20``
-Final denoising strength = ``0.75``
-Denoising strength curve = ``Aggressive``
-Append interrogated prompt at each iteration = ``CLIP``
+* Script = ``Loopback``
+* Loops = ``20``
+* Final denoising strength = ``0.75``
+* Denoising strength curve = ``Aggressive``
+* Append interrogated prompt at each iteration = ``CLIP``
 
 The prompt is:
 ```woman working at a computer terminal```
