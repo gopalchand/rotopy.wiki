@@ -9,8 +9,37 @@ Let's start with the following image: ![ This 1980s photograph, taken within a C
 ### Upload into Stable Diffusion
 I am using version SD XL
 Options are  ``--xformers --opt-sdp-attention --no-half-vae``
+Model is [https://civitai.com/models/133005/juggernaut-xl]( juggernautXL_v7Rundiffusion (6.9GB) )
 
-Save the file and upload it into Stable Diffusion
+Save the file and upload it into Stable Diffusion in the img2img tab
+
+Main parameters:
+Sampling steps = ``20`` (default)
+Width = ``640``
+Height = ``512``
+Batch count = ``1`` (default)
+Batch size = ``1`` (default)
+CFG Scale = ``7`` (default)
+Denoising strength = ``0.5``
+Seed = ``217832897234`` (you can use your own or use -1 to generate a new one)
+
+Script = ``Loopback``
+Loops = ``20``
+Final denoising strength = ``0.75``
+Denoising strength curve = ``Aggressive``
+Append interrogated prompt at each iteration = ``CLIP``
+
+The prompt is:
+```woman working at a computer terminal```
+
+The negative prompt is:
+```lores, text, error, cropped, worst quality, low quality, jpeg artifacts, ugly, duplicate, morbid, mutilated, out of frame, extra fingers, mutated hands, poorly drawn hands, poorly drawn face, mutation, deformed, blurry, dehydrated, bad anatomy, bad proportions, extra limbs, extra arms, extra legs, cloned face, disfigured, gross proportions, malformed limbs, missing arms, missing legs, extra arms, extra legs, fused fingers```
+
+
+Hit generate and find the results folder for Stable Diffusion for today's day:
+``stable-diffusion-webui\outputs\img2img-images\YYYY-MM-DD``
+
+
 
 
 
