@@ -3,10 +3,10 @@
 ## Step by step guide using Stable Diffusion
 
 ### Starting point
-Let's start with the following image: ![ This 1980s photograph, taken within a Centers for Disease Control influenza testing laboratory, showed a laboratorian entering data into an influenza-specific database while seated at a computer workstation.](https://drstemrepair.com/stable-diffusion/rotofy/1980s_computer_worker%2C_Centers_for_Disease_Control.jpg)
+Let's start with the following image: !![1980s_computer_worker,_Centers_for_Disease_Control](https://github.com/gopalchand/Rotofy/assets/45721890/ca5d6734-2665-4052-8c86-76e1e1561988)
 
 ### Upload into Stable Diffusion
-version: ``[v1.7.0](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commit/cf2772fab0af5573da775e7437e6acdca424f26e)  •  python: 3.10.6  •  torch: 2.0.1+cu118  •  xformers: 0.0.20  •  gradio: 3.41.2``
+version: ``[v1.7.0]  •  python: 3.10.6  •  torch: 2.0.1+cu118  •  xformers: 0.0.20  •  gradio: 3.41.2``
 
 Options are  ``--xformers --opt-sdp-attention --no-half-vae``
 Model is [https://civitai.com/models/133005/juggernaut-xl]( juggernautXL_v7Rundiffusion (6.9GB) )
@@ -31,7 +31,7 @@ Main parameters:
 * Denoising strength = ``0.5``
 * Seed = ``217832897234`` (you can use your own or use -1 to generate a new one)
 
-![Parameter settings main](https://drstemrepair.com/stable-diffusion/rotofy/interface1.jpg)
+![interface1](https://github.com/gopalchand/Rotofy/assets/45721890/7b2d9919-f1cb-4aaf-9c77-c974c10c224b)
 
 * Script = ``Loopback``
 * Loops = ``20``
@@ -44,7 +44,7 @@ Main parameters:
 Hit generate and find the results folder for Stable Diffusion for today's day:
 ``stable-diffusion-webui\outputs\img2img-images\YYYY-MM-DD``
 
-![List of PNG images from the Stable Diffusion output folder](https://drstemrepair.com/stable-diffusion/rotofy/image_list.jpg)
+![interface2](https://github.com/gopalchand/Rotofy/assets/45721890/16631f89-ccca-4ed6-95f3-489899b00d7e)
 
 ### Process the resulting files
 
@@ -58,4 +58,4 @@ Copy the relevant files to another folder and then enter the following in a comm
 
 The resulting movie file can now be viewed.
 
-![Example frame showing annotation](https://drstemrepair.com/stable-diffusion/rotofy/example_frame.jpg)
+![example_frame](https://github.com/gopalchand/Rotofy/assets/45721890/6c6642b2-23df-4155-b8b2-df0efb42e7a3)
