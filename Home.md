@@ -31,7 +31,7 @@ Main parameters:
 * Denoising strength = ``0.5``
 * Seed = ``217832897234`` (you can use your own or use -1 to generate a new one)
 
-![Paramter settings main](http://www.drstemprepair.com/stable-diffusion/rotofy/interface1.jpg)
+![Parameter settings main](https://drstemrepair.com/stable-diffusion/rotofy/interface1.jpg)
 
 * Script = ``Loopback``
 * Loops = ``20``
