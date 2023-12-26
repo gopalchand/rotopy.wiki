@@ -15,6 +15,12 @@ Save the file and upload it into Stable Diffusion in the img2img tab
 
 ### Run Image2Image in a Loop
 
+The prompt is:
+```woman working at a computer terminal```
+
+The negative prompt is:
+```lores, text, error, cropped, worst quality, low quality, jpeg artifacts, ugly, duplicate, morbid, mutilated, out of frame, extra fingers, mutated hands, poorly drawn hands, poorly drawn face, mutation, deformed, blurry, dehydrated, bad anatomy, bad proportions, extra limbs, extra arms, extra legs, cloned face, disfigured, gross proportions, malformed limbs, missing arms, missing legs, extra arms, extra legs, fused fingers```
+
 Main parameters:
 * Sampling steps = ``20`` (default)
 * Width = ``640``
@@ -25,21 +31,20 @@ Main parameters:
 * Denoising strength = ``0.5``
 * Seed = ``217832897234`` (you can use your own or use -1 to generate a new one)
 
+![Paramter settings main](http://www.chand.me.uk/sd/rotofy/interface1.jpg)
+
 * Script = ``Loopback``
 * Loops = ``20``
 * Final denoising strength = ``0.75``
 * Denoising strength curve = ``Aggressive``
 * Append interrogated prompt at each iteration = ``CLIP``
 
-The prompt is:
-```woman working at a computer terminal```
-
-The negative prompt is:
-```lores, text, error, cropped, worst quality, low quality, jpeg artifacts, ugly, duplicate, morbid, mutilated, out of frame, extra fingers, mutated hands, poorly drawn hands, poorly drawn face, mutation, deformed, blurry, dehydrated, bad anatomy, bad proportions, extra limbs, extra arms, extra legs, cloned face, disfigured, gross proportions, malformed limbs, missing arms, missing legs, extra arms, extra legs, fused fingers```
-
+![Paramter settings for loopback script](http://www.chand.me.uk/sd/rotofy/interface2.jpg)
 
 Hit generate and find the results folder for Stable Diffusion for today's day:
 ``stable-diffusion-webui\outputs\img2img-images\YYYY-MM-DD``
+
+![List of PNG images from the Stable Diffusion output folder](http://www.chand.me.uk/sd/rotofy/image_list.jpg)
 
 ### Process the resulting files
 
@@ -52,3 +57,5 @@ Copy the relevant files to another folder and then enter the following in a comm
 ```python Rotofy/rotofy.py --annotate --framerate 1```
 
 The resulting movie file can now be viewed.
+
+![Example frame showing annotation](http://www.chand.me.uk/sd/rotofy/example_frame.jpg)
