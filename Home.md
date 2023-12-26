@@ -2,12 +2,12 @@
 
 ## Step by step guide using Stable Diffusion
 
-
 ### Starting point
 Let's start with the following image: ![ This 1980s photograph, taken within a Centers for Disease Control influenza testing laboratory, showed a laboratorian entering data into an influenza-specific database while seated at a computer workstation.](https://upload.wikimedia.org/wikipedia/commons/1/14/1980s_computer_worker%2C_Centers_for_Disease_Control.jpg)
 
 ### Upload into Stable Diffusion
-I am using version SD XL
+``version: [v1.7.0](https://github.com/AUTOMATIC1111/stable-diffusion-webui/commit/cf2772fab0af5573da775e7437e6acdca424f26e)  •  python: 3.10.6  •  torch: 2.0.1+cu118  •  xformers: 0.0.20  •  gradio: 3.41.2``
+
 Options are  ``--xformers --opt-sdp-attention --no-half-vae``
 Model is [https://civitai.com/models/133005/juggernaut-xl]( juggernautXL_v7Rundiffusion (6.9GB) )
 
