@@ -3,7 +3,7 @@
 ## Step by step guide using Stable Diffusion
 
 ### Starting point
-Let's start with the following image: !![1980s_computer_worker,_Centers_for_Disease_Control](https://github.com/gopalchand/Rotofy/assets/45721890/ca5d6734-2665-4052-8c86-76e1e1561988)
+Let's start with the following image: ![1980s_computer_worker,_Centers_for_Disease_Control](https://github.com/gopalchand/Rotofy/assets/45721890/ca5d6734-2665-4052-8c86-76e1e1561988)
 
 ### Upload into Stable Diffusion
 version: ``[v1.7.0]  •  python: 3.10.6  •  torch: 2.0.1+cu118  •  xformers: 0.0.20  •  gradio: 3.41.2``
