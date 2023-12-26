@@ -31,7 +31,7 @@ Main parameters:
 * Denoising strength = ``0.5``
 * Seed = ``217832897234`` (you can use your own or use -1 to generate a new one)
 
-![Paramter settings main](http://www.chand.me.uk/sd/rotofy/interface1.jpg)
+![Paramter settings main](http://www.drstemprepair.com/stable-diffusion/rotofy/interface1.jpg)
 
 * Script = ``Loopback``
 * Loops = ``20``
@@ -39,12 +39,12 @@ Main parameters:
 * Denoising strength curve = ``Aggressive``
 * Append interrogated prompt at each iteration = ``CLIP``
 
-![Paramter settings for loopback script](http://www.chand.me.uk/sd/rotofy/interface2.jpg)
+![Paramter settings for loopback script](http://www.drstemprepair.com/stable-diffusion/rotofy/interface2.jpg)
 
 Hit generate and find the results folder for Stable Diffusion for today's day:
 ``stable-diffusion-webui\outputs\img2img-images\YYYY-MM-DD``
 
-![List of PNG images from the Stable Diffusion output folder](http://www.chand.me.uk/sd/rotofy/image_list.jpg)
+![List of PNG images from the Stable Diffusion output folder](http://www.drstemprepair.com/stable-diffusion/rotofy/image_list.jpg)
 
 ### Process the resulting files
 
@@ -58,4 +58,4 @@ Copy the relevant files to another folder and then enter the following in a comm
 
 The resulting movie file can now be viewed.
 
-![Example frame showing annotation](http://www.chand.me.uk/sd/rotofy/example_frame.jpg)
+![Example frame showing annotation](http://www.drstemprepair.com/stable-diffusion/example_frame.jpg)
