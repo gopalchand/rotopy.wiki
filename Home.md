@@ -1,12 +1,10 @@
-# The RotoPy Wiki
+# The RotoPy Wiki: A step-by-step guide using Stable Diffusion
 ![rotopy](https://github.com/gopalchand/rotopy/assets/45721890/ca7e431e-1f93-497c-b33a-62c59cdd5ae6)
 
-## Step by step guide using Stable Diffusion
-
-### Starting point
+## Starting point
 Let's start with the following image: ![1980s_computer_worker,_Centers_for_Disease_Control](https://github.com/gopalchand/rotopy/assets/45721890/ca5d6734-2665-4052-8c86-76e1e1561988)
 
-### Upload into Stable Diffusion
+## Upload into Stable Diffusion
 version: ``[v1.7.0]  •  python: 3.10.6  •  torch: 2.0.1+cu118  •  xformers: 0.0.20  •  gradio: 3.41.2``
 
 Options are  
@@ -57,7 +55,7 @@ Hit generate and find the results folder for Stable Diffusion for today's date:
 
 ![Image_list](https://github.com/gopalchand/rotopy/assets/45721890/aeb1fe1b-8662-431e-bfe3-3e5a5debb719)
 
-### Process the resulting files
+## Process the resulting files
 
 exiftool (https://exiftool.org/) and ffmpeg (https://ffmpeg.org/) must be installed. Ensure that the directories for the binaries are in the PATH: exiftool.exe and ffmpeg.exe (use this for assistance: https://www.computerhope.com/issues/ch000549.htm#windows10)
 
