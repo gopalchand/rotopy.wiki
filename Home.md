@@ -8,18 +8,26 @@ Let's start with the following image: ![1980s_computer_worker,_Centers_for_Disea
 ### Upload into Stable Diffusion
 version: ``[v1.7.0]  •  python: 3.10.6  •  torch: 2.0.1+cu118  •  xformers: 0.0.20  •  gradio: 3.41.2``
 
-Options are  ``--xformers --opt-sdp-attention --no-half-vae``
-Model is [https://civitai.com/models/133005/juggernaut-xl]( juggernautXL_v7Rundiffusion (6.9GB) )
+Options are  
+```
+--xformers --opt-sdp-attention --no-half-vae
+```
+
+The model I have chosen is [https://civitai.com/models/133005/juggernaut-xl]( juggernautXL_v7Rundiffusion (6.9GB) )
 
 Save the file and upload it into Stable Diffusion in the img2img tab
 
 ### Run Image2Image in a Loop
 
 The prompt is:
-```woman working at a computer terminal```
+```
+woman working at a computer terminal
+```
 
 The negative prompt is:
-```lores, text, error, cropped, worst quality, low quality, jpeg artifacts, ugly, duplicate, morbid, mutilated, out of frame, extra fingers, mutated hands, poorly drawn hands, poorly drawn face, mutation, deformed, blurry, dehydrated, bad anatomy, bad proportions, extra limbs, extra arms, extra legs, cloned face, disfigured, gross proportions, malformed limbs, missing arms, missing legs, extra arms, extra legs, fused fingers```
+```
+lores, text, error, cropped, worst quality, low quality, jpeg artifacts, ugly, duplicate, morbid, mutilated, out of frame, extra fingers, mutated hands, poorly drawn hands, poorly drawn face, mutation, deformed, blurry, dehydrated, bad anatomy, bad proportions, extra limbs, extra arms, extra legs, cloned face, disfigured, gross proportions, malformed limbs, missing arms, missing legs, extra arms, extra legs, fused fingers
+```
 
 Main parameters:
 * Sampling steps = ``20`` (default)
@@ -31,7 +39,7 @@ Main parameters:
 * Denoising strength = ``0.5``
 * Seed = ``217832897234`` (you can use your own or use -1 to generate a new one)
 
-![interface1](https://github.com/gopalchand/Rotofy/assets/45721890/7b2d9919-f1cb-4aaf-9c77-c974c10c224b)
+![Main parameter settings](https://github.com/gopalchand/Rotofy/assets/45721890/7b2d9919-f1cb-4aaf-9c77-c974c10c224b)
 
 * Script = ``Loopback``
 * Loops = ``20``
@@ -39,12 +47,12 @@ Main parameters:
 * Denoising strength curve = ``Aggressive``
 * Append interrogated prompt at each iteration = ``CLIP``
 
-![Paramter settings for loopback script](https://drstemrepair.com/stable-diffusion/rotofy/interface2.jpg)
+![Parameter settings for loopback script](https://github.com/gopalchand/Rotofy/assets/45721890/b8973840-eed8-4efb-97d9-2ac96b0e0a0e)
 
 Hit generate and find the results folder for Stable Diffusion for today's date:
 ``stable-diffusion-webui\outputs\img2img-images\YYYY-MM-DD\``
 
-![interface2](https://github.com/gopalchand/Rotofy/assets/45721890/16631f89-ccca-4ed6-95f3-489899b00d7e)
+![Image_list](https://github.com/gopalchand/Rotofy/assets/45721890/aeb1fe1b-8662-431e-bfe3-3e5a5debb719)
 
 ### Process the resulting files
 
