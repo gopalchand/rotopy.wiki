@@ -41,8 +41,8 @@ Main parameters:
 
 ![Paramter settings for loopback script](https://drstemrepair.com/stable-diffusion/rotofy/interface2.jpg)
 
-Hit generate and find the results folder for Stable Diffusion for today's day:
-``stable-diffusion-webui\outputs\img2img-images\YYYY-MM-DD``
+Hit generate and find the results folder for Stable Diffusion for today's date:
+``stable-diffusion-webui\outputs\img2img-images\YYYY-MM-DD\``
 
 ![interface2](https://github.com/gopalchand/Rotofy/assets/45721890/16631f89-ccca-4ed6-95f3-489899b00d7e)
 
@@ -52,10 +52,31 @@ exiftool (https://exiftool.org/) and ffmpeg (https://ffmpeg.org/) must be instal
 
 Check that exiftool.exe and ffmpeg.exe can be run from a command prompt.
 
-Copy the relevant files to another folder and then enter the following in a command prompt:
-```git clone https://github.com/gopalchand/Rotofy```
-```python Rotofy/rotofy.py --annotate --framerate 1```
+```
+pip install opencv-python
+git clone https://github.com/gopalchand/rotofy
+cd rotofy
+```
 
-The resulting movie file can now be viewed.
+Copy the relevant Stable Diffusion PNG files to the input folder under rotify
+
+```
+python rotofy.py --annotate
+```
+
+The resulting movie file can now be viewed as output.mkv in the output folder. Use the `--framerate` option to slow it down (be aware that the last frame may be display in the video player as a known issue with FFMPEG and non-default framerates):
+
+```
+python rotofy.py --annotate --framerate 2 --overwritemovie
+```
+
+`--framerate 2` will create a movie with a framerate of 2 per second. `--overwritemovie` will overwrite the output.mkv file without prompting.
+
+Files produced over multiple should be renamed to put them in the right order:
+```
+python rotofy.py --annotate --framerate 1 --overwritemovie
+```
+
+The resulting movie file at 1 frame per second can now be viewed as output.mkv in the output folder.
 
 ![example_frame](https://github.com/gopalchand/Rotofy/assets/45721890/6c6642b2-23df-4155-b8b2-df0efb42e7a3)
