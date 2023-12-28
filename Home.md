@@ -13,7 +13,7 @@ Options are
 --xformers --opt-sdp-attention --no-half-vae
 ```
 
-The model I have chosen is ![https://civitai.com/models/133005/juggernaut-xl]( juggernautXL_v7Rundiffusion (6.9GB) )
+The model I have chosen is ![juggernautXL_v7Rundiffusion](https://civitai.com/models/133005/juggernaut-xl)
 
 Save the file and upload it into Stable Diffusion in the img2img tab
 
