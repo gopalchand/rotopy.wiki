@@ -13,9 +13,11 @@ Options are
 --xformers --opt-sdp-attention --no-half-vae
 ```
 
-The model I have chosen is ![juggernautXL_v7Rundiffusion](https://civitai.com/models/133005/juggernaut-xl)
+The model I have chosen is [juggernaut_v7Randidiffusion](https://civitai.com/models/133005/juggernaut-xl)
 
-Save the file and upload it into Stable Diffusion in the img2img tab
+Save the file in the appropriate models folder.
+
+Go to the img2img tab in Stable Diffusion, refresh the model list and select the juggernaut_v7Randidiffusion model.
 
 ### Run Image2Image in a Loop
 
