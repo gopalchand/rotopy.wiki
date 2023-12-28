@@ -1,4 +1,5 @@
 # The RotoPy Wiki
+![rotopy](https://github.com/gopalchand/rotopy/assets/45721890/ca7e431e-1f93-497c-b33a-62c59cdd5ae6)
 
 ## Step by step guide using Stable Diffusion
 
